@@ -1,4 +1,4 @@
-# FolioLab
+# FolioLab: a portfolio website built from your GitHub repositories
 
 ![FolioLab](images/FolioLab-new.svg)
 
