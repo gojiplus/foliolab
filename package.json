@@ -21,7 +21,7 @@
     "check:action": "npm run build:action && git diff --exit-code -- action-dist/index.cjs"
   },
   "overrides": {
-    "postcss-selector-parser": "^7.1.6"
+    "postcss-selector-parser": "^7.2.1"
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
